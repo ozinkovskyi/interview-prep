@@ -33,3 +33,8 @@ My personal interview prep notes. Mostly system design + behavioral. Built up ov
 ## Disclaimer
 
 These are MY notes. Some are right, some are out of date, some reflect personal opinions about tradeoffs that another senior engineer would disagree with. Use as a starting point, not gospel.
+
+## Recent additions (2026-05)
+
+- 2026 interview cycle observations under `post-interview/`
+- Tradeoff-defense section under `system-design/03-news-feed.md`
