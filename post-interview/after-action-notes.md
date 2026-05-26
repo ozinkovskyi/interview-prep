@@ -54,3 +54,8 @@ The goal is each interview makes the next one better.
 - Ask the hardest question of the manager: "If I were going to leave in 18 months, what would the most likely reason be?"
 
 Their answer reveals a lot. A good manager has thought about this. A bad one will deflect.
+
+## What I learned interviewing in 2026 cycle
+
+- Companies are asking more about AI/LLM system design. Have a story about RAG / vector DB / cost-vs-quality tradeoff.
+- Behavioral questions getting more specific — pre-pad your STAR stories with the "what I would do differently" angle.

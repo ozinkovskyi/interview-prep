@@ -72,3 +72,14 @@ Cassandra/HBase for posts themselves:
 - Real-time requirement? (changes everything — pull is much closer to real-time)
 - Ad insertion / sponsored posts? (adds a separate query path — usually handled by a "blender" service after the merge)
 - Personalization / ranking? (out of scope for "timeline order" — ranked feed is a separate problem class involving an ML service)
+
+## Tradeoffs you should be ready to defend (added 2026-04)
+
+Interviewers often probe one specific tradeoff for 10+ minutes. Common ones in 2026:
+
+- SQL vs NoSQL for the main store
+- Sync vs async fanout for celebrity posts
+- Cache invalidation strategy (TTL vs event-driven)
+- Push vs pull notification delivery
+
+Have a 2-sentence default position for each, plus an exception case where you would flip.
